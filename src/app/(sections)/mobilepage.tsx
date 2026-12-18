@@ -15,13 +15,16 @@ export default function MobilePage() {
                     duration: 1.5,
                     delay: 0
                 }}
-                className="flex justify-center gap-10 pt-7 px-6"
+                className="flex justify-center gap-8 pt-7 px-6"
             >
                 <a href={RESUME_LINK} target="_blank" className="font-serif text-lg italic font-light">
                     Resume
                 </a>
                 <a href="mailto:hello@soohyunchoi.com" className="font-serif text-lg italic font-light">
                     Email
+                </a>
+                <a href="https://www.instagram.com/sushchoi" target="_blank" rel="noopener noreferrer" className="font-serif text-lg italic font-light">
+                    Instagram
                 </a>
             </motion.div>
             <main className="w-full px-4 py-8">
@@ -100,8 +103,8 @@ export default function MobilePage() {
                 className="-mt-40 px-4 pb-8 w-full flex justify-center"
             >
                 <img
-                    src="/assets/images/2.0/IMG_0539.webp"
-                    alt="Photo"
+                    src="/assets/images/2.0/IMG_2916.webp"
+                    alt="Soohyun sitting on a boulder above a glacier valley"
                     className="rounded-lg w-full max-w-md"
                 />
             </motion.div>
